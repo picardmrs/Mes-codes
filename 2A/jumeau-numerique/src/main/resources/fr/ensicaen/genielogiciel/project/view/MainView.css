@@ -1,0 +1,76 @@
+/* Apparence générale de la fenêtre */
+.main-window {
+    -fx-background-color: #f3f5f8;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-accent: #2b5c8a;
+    -fx-focus-color: #2b5c8a;
+}
+
+/* Bandeau du titre : fond blanc, un trait en bas */
+.title-bar {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #d9dee5 transparent;
+}
+.app-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+/* Cartes : blocs blancs à coins arrondis */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d9dee5;
+    -fx-border-radius: 8;
+    -fx-padding: 10 14 10 14;
+}
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+/* Boutons : sobres, et le bouton principal en couleur */
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #b8c1cc;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-padding: 6 14 6 14;
+    -fx-text-fill: #1f2937;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #eef3f8;
+}
+.button:pressed {
+    -fx-background-color: #dde7f1;
+}
+.button.primary {
+    -fx-background-color: #2b5c8a;
+    -fx-border-color: #2b5c8a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button.primary:hover {
+    -fx-background-color: #234c73;
+}
+
+/* Barre de temps : plus épaisse, coins arrondis */
+.progress-bar .track {
+    -fx-background-color: #e6ebf1;
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+}
+.progress-bar .bar {
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+    -fx-padding: 5;
+}
+
+/* Textes secondaires */
+.muted {
+    -fx-text-fill: #5b6675;
+}

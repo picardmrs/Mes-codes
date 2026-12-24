@@ -1,9 +1,25 @@
-# macOS metadata
+# Système et éditeurs
 .DS_Store
+__MACOSX/
+*~
+*.sw?
+.idea/
+.vscode/
 
-# Avoid committing nested git metadata
-TPE histogramme/.git.bak/
-
-# Build outputs
-TPE histogramme/bin/test.bin
+# Fichiers compilés
+*.o
+*.class
 *.dSYM/
+__pycache__/
+obj/
+/1A/tpe-histogramme/bin/*
+!/1A/tpe-histogramme/bin/.gitkeep
+/2A/systeme/*/bin/
+
+# Gradle et Android
+.gradle/
+build/
+local.properties
+
+# Métadonnées Git imbriquées
+.git.bak/

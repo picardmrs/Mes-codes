@@ -1,0 +1,66 @@
+.sim-area {
+    -fx-background-color: white;
+}
+
+/* Machine : carré noir + état en dessous */
+.machine {
+    -fx-alignment: top-center;
+    -fx-spacing: 6;
+}
+
+.machine-body {
+    -fx-background-color: black;
+}
+
+.machine-name {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.machine-state {
+    -fx-font-size: 14px;
+}
+
+/* Robot et stocks : carré blanc bordé de noir */
+.robot, .stock {
+    -fx-background-color: white;
+    -fx-border-color: black;
+    -fx-border-width: 2;
+}
+
+.robot .label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.stock .label {
+    -fx-font-size: 20px;
+}
+
+/* le symbole ∞ du stock brut, plus gros */
+.raw-stock .label {
+    -fx-font-size: 40px;
+}
+
+/* stockMachine (plateforme) et lots */
+.machine-stock {
+    -fx-fill: transparent;
+    -fx-stroke: black;
+    -fx-stroke-width: 2;
+}
+
+/* indicateur : plateforme verte quand le lot posé est usiné */
+.machine-stock-finished {
+    -fx-fill: transparent;
+    -fx-stroke: #16a34a;
+    -fx-stroke-width: 2;
+}
+
+.piece {
+    -fx-fill: #9ca3af;
+}
+
+.robot-arm {
+    -fx-fill: black;
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.transform.Rotate?>
+
+<fx:root type="javafx.scene.layout.Pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+         prefWidth="60.0" prefHeight="60.0" stylesheets="@simulation.css">
+    <children>
+        <!-- Bras : origine au centre du robot, dessiné vers le haut ; pivote autour du centre. -->
+        <Group fx:id="_arm" layoutX="30.0" layoutY="30.0" visible="false">
+            <transforms>
+                <Rotate fx:id="_armRotation"/>
+            </transforms>
+            <children>
+                <Rectangle height="58.0" styleClass="robot-arm" width="6.0" x="-3.0" y="-88.0"/>
+                <Rectangle fx:id="_heldPiece" height="10.0" styleClass="piece" width="36.0" x="-18.0" y="-98.0"/>
+            </children>
+        </Group>
+        <StackPane prefHeight="60.0" prefWidth="60.0" styleClass="robot">
+            <children>
+                <Label text="R"/>
+            </children>
+        </StackPane>
+    </children>
+</fx:root>

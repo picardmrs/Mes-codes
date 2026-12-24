@@ -1,0 +1,14 @@
+# User-specific stuff:
+
+*~
+
+# IntelliJ
+/out/
+/.idea/
+
+# Gradle.gitignore
+.gradle
+/build/
+
+# Fichiers compilés par l'IDE (VS Code / Eclipse)
+/bin/

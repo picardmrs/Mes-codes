@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+
+<fx:root type="javafx.scene.layout.StackPane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+         prefWidth="60.0" prefHeight="60.0" styleClass="stock" stylesheets="@simulation.css">
+    <children>
+        <Label fx:id="_label" text="0"/>
+    </children>
+</fx:root>

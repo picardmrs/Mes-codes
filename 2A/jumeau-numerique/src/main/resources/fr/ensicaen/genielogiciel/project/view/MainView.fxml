@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="650" prefWidth="1000" styleClass="main-window" stylesheets="@MainView.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.ensicaen.genielogiciel.project.view.MainView">
+   <top>
+      <HBox alignment="CENTER_LEFT" styleClass="title-bar" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
+         </padding>
+         <children>
+            <Label styleClass="app-title" text="%project.title" />
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <VBox spacing="10.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" />
+         </padding>
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="card">
+               <children>
+                  <Button fx:id="_startButton" mnemonicParsing="false" onAction="#onStartSimulation" styleClass="primary" text="%main.start" />
+                  <Button fx:id="_pauseButton" mnemonicParsing="false" onAction="#onPauseSimulation" text="%main.pause" />
+                  <Button fx:id="_resumeButton" mnemonicParsing="false" onAction="#onResumeSimulation" text="%main.resume" />
+                  <Button fx:id="_stopButton" mnemonicParsing="false" onAction="#onStopSimulation" text="%main.stop" />
+                  <Label styleClass="muted" text="%main.time">
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </Label>
+                  <ProgressBar fx:id="_timeProgress" prefWidth="300.0" progress="0.0" />
+                  <Label fx:id="_timeLabel" />
+                  <Label fx:id="_totalLabel">
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+            <StackPane fx:id="_cellContainer" prefHeight="150.0" prefWidth="200.0" VBox.vgrow="ALWAYS" />
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

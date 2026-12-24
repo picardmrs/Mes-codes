@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Flux RSS</string>
+    <string name="image_precedente">Précédent</string>
+    <string name="image_suivante">Suivant</string>
+    <string name="test_image_title">Titre de test</string>
+    <string name="test_image_date">Date de test</string>
+    <string name="description_image">Image de l\'article</string>
+    <string name="test_image_description">Description de test</string>
+    <string name="menu_une">Actualités</string>
+    <string name="menu_economie">Économie</string>
+    <string name="menu_sport">Sport</string>
+    <string name="menu_refresh">Rafraîchir</string>
+</resources>
